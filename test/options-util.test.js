@@ -349,6 +349,7 @@ function createProfileOptionsUpdatedTestData1() {
             enableDefaultAudioSources: true,
         },
         scanning: {
+            scanOnDoubleClick: false,
             selectText: true,
             alphanumeric: true,
             autoHideResults: false,
@@ -708,7 +709,7 @@ function createOptionsUpdatedTestData1() {
             },
         ],
         profileCurrent: 0,
-        version: 79,
+        version: 80,
         global: {
             database: {
                 prefixWildcardsSupported: false,

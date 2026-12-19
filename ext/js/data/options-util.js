@@ -597,6 +597,7 @@ export class OptionsUtil {
             this._updateVersion77,
             this._updateVersion78,
             this._updateVersion79,
+            this._updateVersion80,
         ];
         /* eslint-enable @typescript-eslint/unbound-method */
         if (typeof targetVersion === 'number' && targetVersion < result.length) {
@@ -1869,10 +1870,20 @@ export class OptionsUtil {
     }
 
     /**
+     *  - Added scanning.scanOnDoubleClick
+     *  @type {import('options-util').UpdateFunction}
+     */
+    async _updateVersion78(options) {
+        for (const profile of options.profiles) {
+            profile.options.scanning.scanOnDoubleClick = false;
+        }
+    }
+
+    /**
      * - Added saved copy dictionary exclusions.
      * @type {import('options-util').UpdateFunction}
      */
-    _updateVersion78(options) {
+    _updateVersion79(options) {
         for (const profile of options.profiles) {
             profile.options.general.copyExcludedDictionaries = [];
         }
@@ -1882,10 +1893,10 @@ export class OptionsUtil {
      * - Initialized the global editable image copy rule collection once.
      * @type {import('options-util').UpdateFunction}
      */
-    _updateVersion79(options) {
+    _updateVersion80(options) {
         if (typeof options.global.copyImageRules === 'undefined') {
             options.global.copyImageRules = clone(this._copyImageRuleSeed);
-        }
+             }
     }
 
     /**

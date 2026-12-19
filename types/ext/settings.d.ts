@@ -199,6 +199,7 @@ export type ScanningOptions = {
     inputs: ScanningInput[];
     preventMiddleMouse: ScanningPreventSecondaryMouseOptions;
     preventBackForward: ScanningPreventSecondaryMouseOptions;
+    scanOnDoubleClick: boolean;
     selectText: boolean;
     alphanumeric: boolean;
     autoHideResults: boolean;
